@@ -1,4 +1,4 @@
-# comfyui-various · 接线图册
+# Various · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-05.md)　·　[下一页](ports-07.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `JWLoopImageSequence`　·　菜单 `jamesWalker55`
 
-```mermaid
-flowchart LR
-    N["Loop Image Sequence"]
-    A["images · IMAGE<br/>target_frames · INT"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Loop Image Sequence · 接线图](art/node-051.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -43,15 +35,7 @@ flowchart LR
 
 工作流标识 `JWMaskLikeImageSize`　·　菜单 `jamesWalker55`
 
-```mermaid
-flowchart LR
-    N["Mask Like Image Size"]
-    A["image · IMAGE<br/>value · FLOAT"] -->|必填| N
-    N -->|输出| Z["MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Mask Like Image Size · 接线图](art/node-052.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -65,15 +49,7 @@ flowchart LR
 
 工作流标识 `JWMaskResize`　·　菜单 `jamesWalker55`
 
-```mermaid
-flowchart LR
-    N["Mask Resize"]
-    A["mask · MASK<br/>height · INT<br/>width · INT<br/>interpolation_mode · COMBO"] -->|必填| N
-    N -->|输出| Z["MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Mask Resize · 接线图](art/node-053.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -89,15 +65,7 @@ flowchart LR
 
 工作流标识 `JWMaskSequenceFromMask`　·　菜单 `jamesWalker55`
 
-```mermaid
-flowchart LR
-    N["Mask Sequence From Mask"]
-    A["mask · MASK<br/>batch_size · INT"] -->|必填| N
-    N -->|输出| Z["MASK_SEQUENCE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Mask Sequence From Mask · 接线图](art/node-054.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -111,15 +79,7 @@ flowchart LR
 
 工作流标识 `RAFTEstimate`　·　菜单 `jamesWalker55`
 
-```mermaid
-flowchart LR
-    N["RAFT Estimate"]
-    A["image_a · IMAGE<br/>image_b · IMAGE"] -->|必填| N
-    N -->|输出| Z["RAFT_FLOW"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![RAFT Estimate · 接线图](art/node-055.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -133,15 +93,7 @@ flowchart LR
 
 工作流标识 `RAFTFlowToImage`　·　菜单 `jamesWalker55`
 
-```mermaid
-flowchart LR
-    N["RAFT Flow to Image"]
-    A["raft_flow · RAFT_FLOW"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![RAFT Flow to Image · 接线图](art/node-056.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -154,15 +106,7 @@ flowchart LR
 
 工作流标识 `RAFTLoadFlowFromEXRChannels`　·　菜单 `jamesWalker55`
 
-```mermaid
-flowchart LR
-    N["RAFT Load Flow from EXR Channels"]
-    A["path · STRING<br/>x_channel · COMBO<br/>y_channel · COMBO<br/>invert_x · COMBO<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["RAFT_FLOW"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![RAFT Load Flow from EXR Channels · 接线图](art/node-057.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -179,15 +123,7 @@ flowchart LR
 
 工作流标识 `JWString`　·　菜单 `jamesWalker55`
 
-```mermaid
-flowchart LR
-    N["String"]
-    A["text · STRING"] -->|必填| N
-    N -->|输出| Z["STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![String · 接线图](art/node-058.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -200,15 +136,7 @@ flowchart LR
 
 工作流标识 `JWStringMultiline`　·　菜单 `jamesWalker55`
 
-```mermaid
-flowchart LR
-    N["String (Multiline)"]
-    A["text · STRING"] -->|必填| N
-    N -->|输出| Z["STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![String (Multiline) · 接线图](art/node-059.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -221,15 +149,7 @@ flowchart LR
 
 工作流标识 `JWStringConcat`　·　菜单 `jamesWalker55`
 
-```mermaid
-flowchart LR
-    N["String Concatenate"]
-    A["a · STRING<br/>b · STRING"] -->|必填| N
-    N -->|输出| Z["STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![String Concatenate · 接线图](art/node-060.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

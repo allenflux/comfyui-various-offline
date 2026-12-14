@@ -1,4 +1,4 @@
-# comfyui-various · 接线图册
+# Various · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-06.md)
 
@@ -17,15 +17,7 @@
 
 工作流标识 `JWStringGetLine`　·　菜单 `jamesWalker55`
 
-```mermaid
-flowchart LR
-    N["String Get Line"]
-    A["source · STRING<br/>line_index · INT"] -->|必填| N
-    N -->|输出| Z["STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![String Get Line · 接线图](art/node-061.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -39,15 +31,7 @@ flowchart LR
 
 工作流标识 `JWStringReplace`　·　菜单 `jamesWalker55`
 
-```mermaid
-flowchart LR
-    N["String Replace"]
-    A["source · STRING<br/>to_replace · STRING<br/>replace_with · STRING"] -->|必填| N
-    N -->|输出| Z["STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![String Replace · 接线图](art/node-062.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -62,15 +46,7 @@ flowchart LR
 
 工作流标识 `JWStringSplit`　·　菜单 `jamesWalker55`
 
-```mermaid
-flowchart LR
-    N["String Split"]
-    A["source · STRING<br/>split_by · STRING<br/>from_right · COMBO"] -->|必填| N
-    N -->|输出| Z["STRING<br/>STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![String Split · 接线图](art/node-063.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -86,15 +62,7 @@ flowchart LR
 
 工作流标识 `JWStringToFloat`　·　菜单 `jamesWalker55`
 
-```mermaid
-flowchart LR
-    N["String to Float"]
-    A["text · STRING"] -->|必填| N
-    N -->|输出| Z["FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![String to Float · 接线图](art/node-064.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -107,15 +75,7 @@ flowchart LR
 
 工作流标识 `JWStringToInteger`　·　菜单 `jamesWalker55`
 
-```mermaid
-flowchart LR
-    N["String to Integer"]
-    A["text · STRING"] -->|必填| N
-    N -->|输出| Z["INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![String to Integer · 接线图](art/node-065.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -128,15 +88,7 @@ flowchart LR
 
 工作流标识 `JWStringUnescape`　·　菜单 `jamesWalker55`
 
-```mermaid
-flowchart LR
-    N["String Unescape"]
-    A["text · STRING"] -->|必填| N
-    N -->|输出| Z["STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![String Unescape · 接线图](art/node-066.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

@@ -1,4 +1,4 @@
-# comfyui-various · 接线图册
+# Various · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-03.md)　·　[下一页](ports-05.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `JWImageResizeByLongerSide`　·　菜单 `jamesWalker55`
 
-```mermaid
-flowchart LR
-    N["Image Resize by Longer Side"]
-    A["image · IMAGE<br/>size · INT<br/>interpolation_mode · COMBO"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Resize by Longer Side · 接线图](art/node-031.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -44,15 +36,7 @@ flowchart LR
 
 工作流标识 `JWImageResizeByShorterSide`　·　菜单 `jamesWalker55`
 
-```mermaid
-flowchart LR
-    N["Image Resize by Shorter Side"]
-    A["image · IMAGE<br/>size · INT<br/>interpolation_mode · COMBO"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Resize by Shorter Side · 接线图](art/node-032.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -67,15 +51,7 @@ flowchart LR
 
 工作流标识 `JWImageResizeToClosestSDXLResolution`　·　菜单 `jamesWalker55`
 
-```mermaid
-flowchart LR
-    N["Image Resize to Closest SDXL Resolution"]
-    A["image · IMAGE<br/>interpolation_mode · COMBO"] -->|必填| N
-    N -->|输出| Z["IMAGE<br/>WIDTH · INT<br/>HEIGHT · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Resize to Closest SDXL Resolution · 接线图](art/node-033.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -91,15 +67,7 @@ flowchart LR
 
 工作流标识 `JWImageResizeToMegapixels`　·　菜单 `jamesWalker55`
 
-```mermaid
-flowchart LR
-    N["Image Resize to Megapixels"]
-    A["image · IMAGE<br/>megapixels · FLOAT<br/>divisible_by · INT<br/>interpolation_mode · COMBO"] -->|必填| N
-    N -->|输出| Z["IMAGE<br/>WIDTH · INT<br/>HEIGHT · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Resize to Megapixels · 接线图](art/node-034.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -117,15 +85,7 @@ flowchart LR
 
 工作流标识 `JWImageResizeToSquare`　·　菜单 `jamesWalker55`
 
-```mermaid
-flowchart LR
-    N["Image Resize to Square"]
-    A["image · IMAGE<br/>size · INT<br/>interpolation_mode · COMBO"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Resize to Square · 接线图](art/node-035.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -140,15 +100,7 @@ flowchart LR
 
 工作流标识 `JWImageSaturation`　·　菜单 `jamesWalker55`
 
-```mermaid
-flowchart LR
-    N["Image Saturation"]
-    A["image · IMAGE<br/>factor · FLOAT"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Saturation · 接线图](art/node-036.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -162,15 +114,7 @@ flowchart LR
 
 工作流标识 `JWImageSaveToPath`　·　菜单 `jamesWalker55`
 
-```mermaid
-flowchart LR
-    N["Image Save To Path"]
-    A["path · STRING<br/>image · IMAGE<br/>overwrite · COMBO"] -->|必填| N
-    N --> Z["执行终点"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Save To Path · 接线图](art/node-037.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -186,15 +130,7 @@ flowchart LR
 
 工作流标识 `JWImageStackChannels`　·　菜单 `jamesWalker55`
 
-```mermaid
-flowchart LR
-    N["Image Stack Channels"]
-    A["image_a · IMAGE<br/>image_b · IMAGE"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Stack Channels · 接线图](art/node-038.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -208,15 +144,7 @@ flowchart LR
 
 工作流标识 `JWInteger`　·　菜单 `jamesWalker55`
 
-```mermaid
-flowchart LR
-    N["Integer"]
-    A["value · INT"] -->|必填| N
-    N -->|输出| Z["INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Integer · 接线图](art/node-039.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -229,15 +157,7 @@ flowchart LR
 
 工作流标识 `JWIntegerAbsolute`　·　菜单 `jamesWalker55`
 
-```mermaid
-flowchart LR
-    N["Integer Absolute Value"]
-    A["value · INT"] -->|必填| N
-    N -->|输出| Z["INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Integer Absolute Value · 接线图](art/node-040.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

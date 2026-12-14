@@ -1,4 +1,4 @@
-# comfyui-various · 接线图册
+# Various · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-02.md)　·　[下一页](ports-04.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `JWImageFlip`　·　菜单 `jamesWalker55`
 
-```mermaid
-flowchart LR
-    N["Image Flip"]
-    A["image · IMAGE<br/>direction · COMBO"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Flip · 接线图](art/node-021.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -43,15 +35,7 @@ flowchart LR
 
 工作流标识 `JWImageLevels`　·　菜单 `jamesWalker55`
 
-```mermaid
-flowchart LR
-    N["Image Levels"]
-    A["image · IMAGE<br/>min · FLOAT<br/>max · FLOAT"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Levels · 接线图](art/node-022.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -66,15 +50,7 @@ flowchart LR
 
 工作流标识 `JWImageLoadRGB`　·　菜单 `jamesWalker55`
 
-```mermaid
-flowchart LR
-    N["Image Load RGB"]
-    A["path · STRING"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Load RGB · 接线图](art/node-023.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -87,13 +63,7 @@ flowchart LR
 
 工作流标识 `JWImageLoadRGBFromClipboard`　·　菜单 `jamesWalker55`
 
-```mermaid
-flowchart LR
-    N["Image Load RGB From Clipboard"]
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Load RGB From Clipboard · 接线图](art/node-024.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -105,15 +75,7 @@ flowchart LR
 
 工作流标识 `JWImageLoadRGBIfExists`　·　菜单 `jamesWalker55`
 
-```mermaid
-flowchart LR
-    N["Image Load RGB If Exists"]
-    A["default · IMAGE<br/>path · STRING"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Load RGB If Exists · 接线图](art/node-025.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -127,15 +89,7 @@ flowchart LR
 
 工作流标识 `JWImageLoadRGBA`　·　菜单 `jamesWalker55`
 
-```mermaid
-flowchart LR
-    N["Image Load RGBA"]
-    A["path · STRING"] -->|必填| N
-    N -->|输出| Z["IMAGE<br/>MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Load RGBA · 接线图](art/node-026.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -149,13 +103,7 @@ flowchart LR
 
 工作流标识 `JWImageLoadRGBA From Clipboard`　·　菜单 `jamesWalker55`
 
-```mermaid
-flowchart LR
-    N["Image Load RGBA From Clipboard"]
-    N -->|输出| Z["IMAGE<br/>MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Load RGBA From Clipboard · 接线图](art/node-027.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -168,15 +116,7 @@ flowchart LR
 
 工作流标识 `JWImageMix`　·　菜单 `jamesWalker55`
 
-```mermaid
-flowchart LR
-    N["Image Mix"]
-    A["blend_type · COMBO<br/>factor · FLOAT<br/>image_a · IMAGE<br/>image_b · IMAGE"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Mix · 接线图](art/node-028.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -192,15 +132,7 @@ flowchart LR
 
 工作流标识 `JWImageResize`　·　菜单 `jamesWalker55`
 
-```mermaid
-flowchart LR
-    N["Image Resize"]
-    A["image · IMAGE<br/>height · INT<br/>width · INT<br/>interpolation_mode · COMBO"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Resize · 接线图](art/node-029.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -216,15 +148,7 @@ flowchart LR
 
 工作流标识 `JWImageResizeByFactor`　·　菜单 `jamesWalker55`
 
-```mermaid
-flowchart LR
-    N["Image Resize by Factor"]
-    A["image · IMAGE<br/>factor · FLOAT<br/>interpolation_mode · COMBO"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Resize by Factor · 接线图](art/node-030.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
